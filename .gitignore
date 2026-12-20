@@ -1,0 +1,22 @@
+# Build outputs
+out/
+build/
+*.o
+*.elf
+*.d
+*.map
+
+# Release archives and local backups
+release/
+*.orig.bin
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Personal device data (cookies, Bluetooth link keys, cached media)
+Data/
+cookie.txt
+bt.tlv
+avatar.jpg
+covers/
+lyrics/
